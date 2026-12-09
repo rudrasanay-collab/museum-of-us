@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Museum of Us ✨</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #080d20;
+  color: #f5eafa;
+  font-family: Georgia, serif;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#a9b9ff 1px, transparent 1px);
+  background-size: 90px 90px, 140px 140px;
+  background-position: 0 0, 40px 50px;
+  opacity: .35;
+  z-index: 0;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  padding: 55px 20px;
+  max-width: 720px;
+  margin: auto;
+}
+
+.moon {
+  font-size: 65px;
+  margin: 20px;
+  filter: drop-shadow(0 0 20px #c4b5fd);
+}
+
+h1 {
+  font-size: 38px;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  color: #c2b5d8;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.panel {
+  background: rgba(28, 36, 68, .78);
+  border: 1px solid #555477;
+  border-radius: 20px;
+  padding: 28px 22px;
+  margin: 28px 0;
+  box-shadow: 0 0 30px #24264a55;
+}
+
+input {
+  width: 100%;
+  max-width: 300px;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #a99bc9;
+  background: #10172e;
+  color: white;
+  font-size: 16px;
+  text-align: center;
+  margin: 15px 0;
+}
+
+button {
+  background: #b6a1db;
+  color: #101329;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  cursor: pointer;
+  margin: 8px;
+}
+
+button:hover {
+  background: #e2d4ff;
+}
+
+.hidden { display: none; }
+
+.memory {
+  border-bottom: 1px solid #666080;
+  padding: 20px 5px;
+  line-height: 1.9;
+}
+
+.memory:last-child { border: none; }
+
+h2 {
+  color: #d8c5f6;
+  font-weight: normal;
+}
+
+.letter {
+  line-height: 2;
+  text-align: left;
+  white-space: pre-line;
+  color: #eee5f7;
+}
+
+footer {
+  color: #a99bbf;
+  font-size: 13px;
+  margin-top: 50px;
+}
+</style>
+</head>
+
+<body>
+<div class="stars"></div>
+
+<main>
+
+<section id="lock">
+  <div class="moon">☾</div>
+  <h1>Museum of Us</h1>
+  <p class="subtitle">
+    A little universe made of memories,<br>
+    moments and things words sometimes cannot explain.
+  </p>
+
+  <div class="panel">
+    <h2>Some places have keys.</h2>
+    <p>This little universe has one too.</p>
+    <input id="password" type="password"
+      placeholder="Enter our secret word">
+    <br>
+    <button onclick="unlock()">Enter our universe ✨</button>
+    <p id="error" style="color:#ffaaaa"></p>
+  </div>
+</section>
+
+<section id="museum" class="hidden">
+
+  <div class="moon">🌙</div>
+  <h1>Welcome to our little universe.</h1>
+  <p class="subtitle">
+    Some memories deserve their own little museum.
+  </p>
+
+  <div class="panel">
+    <h2>✧ The beginning ✧</h2>
+    <p>17 November 2026</p>
+    <p>11:11 PM</p>
+    <p class="subtitle">
+      The beginning of something we chose together.
+    </p>
+  </div>
+
+  <div class="panel">
+    <h2>✧ A collection of little things ✧</h2>
+
+    <div class="memory">
+      <h2>01 — The ordinary days</h2>
+      The random conversations, unexpected smiles
+      and little moments that become special.
+    </div>
+
+    <div class="memory">
+      <h2>02 — Our little universe</h2>
+      A place where even the smallest memories
+      deserve to be kept.
+    </div>
+
+    <div class="memory">
+      <h2>03 — The imperfect moments</h2>
+      Because not every day is a fairytale,
+      and that's okay.
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>✧ A little letter ✧</h2>
+
+    <div class="letter">
+I know today was hectic.
+
+Everything was rushing, the day was
+a little too much, and somewhere
+between all of it, things didn't
+come out the way I wanted them to.
+
+But I don't want a busy day or a
+small misunderstanding to make
+you question how much I value us.
+
+I'm sorry if my words or actions
+made your day heavier.
+
+I don't expect every moment to be
+perfect. I just want us to keep
+understanding each other, even on
+the difficult days.
+
+And if I could keep one thing from
+today, it would be the reminder
+that the little things matter.
+
+You matter.
+
+So here's a tiny corner of the
+internet dedicated to our memories.
+
+No perfect stories.
+No perfect people.
+Just two people learning,
+laughing and making memories.
+
+                    — Always cheering for us ✧
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2>✧ One last thing ✧</h2>
+    <p>
+      May we collect more sunsets,
+      silly conversations, unexpected
+      adventures and beautiful memories.
+    </p>
+    <div class="moon">☾</div>
+    <p class="subtitle">
+      Some stories are better when
+      they're still being written.
+    </p>
+  </div>
+
+  <footer>
+    Made with care · Museum of Us · 2026
+    <p>Under the same moon, somewhere in our universe. ✨</p>
+  </footer>
+
+</section>
+</main>
+
+<script>
+function unlock() {
+  const entered = document.getElementById("password").value;
+
+  if (entered.toLowerCase() === "pavviii") {
+    document.getElementById("lock").classList.add("hidden");
+    document.getElementById("museum").classList.remove("hidden");
+  } else {
+    document.getElementById("error").textContent =
+      "Not quite! Try our secret word again. ♡";
+  }
+}
+
+document.getElementById("password")
+.addEventListener("keydown", function(event) {
+  if (event.key === "Enter") unlock();
+});
+</script>
+
+</body>
+</html>
